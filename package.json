@@ -1,0 +1,11 @@
+{
+  "name": "ponderada-prog-22-03",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini projeto Node.js para demonstrar RF e RNF de disponibilidade em transferencias Pix.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
